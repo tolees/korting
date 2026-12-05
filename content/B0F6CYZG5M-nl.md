@@ -29,10 +29,10 @@ There's a deal [{{< param title >}}]({{< param buyurl >}})  here:
 ℹ️:
 
 - Met 99,5% pure Q10 + vitamine C
-- Verbetert de elasticiteit van de huid vanaf 10 dagen*
-- Hydrateert intensief voor 48 uur*
-- Geeft een aangename geur
 - Verstevigt de huid zichtbaar
+- Geeft een aangename geur
+- Hydrateert intensief voor 48 uur*
+- Verbetert de elasticiteit van de huid vanaf 10 dagen*
 
 [🛒 Buy it now!!]({{< param buyurl >}})
 {{<world>}}B0F6CYZG5M{{</world>}}

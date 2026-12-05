@@ -28,11 +28,11 @@ You've got [{{< param title >}}]({{< param buyurl >}}) at the following link:
 
 ℹ️:
 
-- SPF 16
 - Nieuwe skin-matching technologie: Meer pigmenten. Een preciezere match.
+- SPF 16
 - Natuurlijke dekking
-- Formule verrijkt met hyaluronzuur
 - beschikbaar in 45 tinten
+- Formule verrijkt met hyaluronzuur
 
 [🛒 Check the deal!!]({{< param buyurl >}})
 {{<world>}}B0138MFOEI{{</world>}}

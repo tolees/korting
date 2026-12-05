@@ -28,11 +28,11 @@ There's a deal [{{< param title >}}]({{< param buyurl >}})  here:
 
 ℹ️:
 
+- Drievoudige verzorging
+- Universeel passende kleur: staat alle huidskleuren
 - Langdurige kleur en levendig, soepel haar
 - Tot 100% grijsdekking
-- Universeel passende kleur: staat alle huidskleuren
 - Bevat een beschermende crèmekleuring, een zachte pH shampoo en een voedend haarmasker
-- Drievoudige verzorging
 
 [🛒 Buy it now!!]({{< param buyurl >}})
 {{<world>}}B0C7CX2YT2{{</world>}}

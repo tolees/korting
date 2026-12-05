@@ -28,8 +28,8 @@ You've got [{{< param title >}}]({{< param buyurl >}}) at the following link:
 
 ℹ️:
 
-- Inhoud: 150 ml
 - Dit parfum kan in de zon worden gedragen zonder reactie van de huid
+- Inhoud: 150 ml
 - 1 stuk
 
 [🛒 Check the deal!!]({{< param buyurl >}})

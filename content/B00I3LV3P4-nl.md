@@ -28,10 +28,10 @@ You can find [{{< param title >}}]({{< param buyurl >}}) with a discount here:
 
 ℹ️:
 
-- Licht, opvouwbaar ontwerp voor een zeer mobiele muziekervaring.
-- 30 mm ferriet drivers voor krachtig, uitgebalanceerd geluid.
 - Hoofdtelefoonfunctie dankzij geïntegreerde microfoon.
 - Gevoerde oorschelpen voor aangenaam luistercomfort.
+- Licht, opvouwbaar ontwerp voor een zeer mobiele muziekervaring.
+- 30 mm ferriet drivers voor krachtig, uitgebalanceerd geluid.
 - Frequentiebereik: 10-24.000 Hz
 
 [🛒 Buy it!!]({{< param buyurl >}})

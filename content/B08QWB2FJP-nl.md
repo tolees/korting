@@ -28,11 +28,11 @@ You can find [{{< param title >}}]({{< param buyurl >}}) with a discount here:
 
 ℹ️:
 
-- koordsluiting
 - Manchetten aan de enkels
-- Geschikt voor alle leeftijden
 - Fleecevoering
 - Het verwarmingsmateriaal
+- koordsluiting
+- Geschikt voor alle leeftijden
 
 [🛒 Buy it!!]({{< param buyurl >}})
 {{<world>}}B08QWB2FJP{{</world>}}

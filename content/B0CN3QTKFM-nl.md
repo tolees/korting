@@ -28,13 +28,13 @@ You've got [{{< param title >}}]({{< param buyurl >}}) at the following link:
 
 ℹ️:
 
-- Omni-Tech waterdichte ademende naad verzegelde membraan bootie constructie
-- Omni-Heat reflecterende voering
-- Wandel en trekkingschoenen van het merk COLUMBIA
-- Techlite lichtgewicht tussenzool voor langdurige superieure demping en hoge energieteruggave
 - Omni-Grip niet-markerend tractierubber
 - Bovenwerk van waterdicht mesh/leer
 - Waterdicht schoenen; Let op: veters en ritsen in Columbia Sportswear Company schoenen zijn niet waterdicht
+- Techlite lichtgewicht tussenzool voor langdurige superieure demping en hoge energieteruggave
+- Omni-Heat reflecterende voering
+- Omni-Tech waterdichte ademende naad verzegelde membraan bootie constructie
+- Wandel en trekkingschoenen van het merk COLUMBIA
 
 [🛒 Check the deal!!]({{< param buyurl >}})
 {{<world>}}B0CN3QTKFM{{</world>}}

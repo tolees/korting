@@ -29,10 +29,10 @@ You can find [{{< param title >}}]({{< param buyurl >}}) with a discount here:
 ℹ️:
 
 - Silliconenvrije vloeibare formule
-- Geeft het haar een schitterende glans
 - L’Oréal Paris Elvive Dream Lengths 8 Seconden Wonder Water - Lang, Beschadigd Haar - Maakt het haar tot wel 10x zachter - Geeft het haar een schitterende glans - 200ml
 - Maakt het haar tot wel 10x zachter
 - vloeibare formule
+- Geeft het haar een schitterende glans
 
 [🛒 Buy it!!]({{< param buyurl >}})
 {{<world>}}B0B7MQLZVS{{</world>}}

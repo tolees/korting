@@ -28,10 +28,10 @@ You've got [{{< param title >}}]({{< param buyurl >}}) at the following link:
 
 ℹ️:
 
-- bloemig
-- muskus
 - De flacon heeft een sterke expressiviteit en is ondergedompeld in parelwit
+- bloemig
 - Geurnoten: hout
+- muskus
 - Een prachtige en heldere damesgeur voor een temperamentvolle vrouw
 - 100 ml Eau de Toilette (EdT) spray
 

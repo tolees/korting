@@ -28,10 +28,10 @@ There's a deal [{{< param title >}}]({{< param buyurl >}})  here:
 
 ℹ️:
 
-- Formule is licht, niet-vettig en bevat geen zelfbruiner
 - Onmiddellijk bescherming tegen verbranding en vroegtijdige huidveroudering
 - Beschermt onmiddellijk tegen UVA/UVB-stralen
 - Bewezen melanine activering
+- Formule is licht, niet-vettig en bevat geen zelfbruiner
 - Waterbestendige formule
 
 [🛒 Buy it now!!]({{< param buyurl >}})

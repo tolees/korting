@@ -28,11 +28,11 @@ You can find [{{< param title >}}]({{< param buyurl >}}) with a discount here:
 
 ℹ️:
 
-- Niet waterbestendig
 - Schoenbreedte: smal
-- Binnenmateriaal: Leer
-- Bovenmateriaal: leer
 - Voering: leer
+- Binnenmateriaal: Leer
+- Niet waterbestendig
+- Bovenmateriaal: leer
 - Sluiting: ethyleenvinylacetaat
 
 [🛒 Buy it!!]({{< param buyurl >}})

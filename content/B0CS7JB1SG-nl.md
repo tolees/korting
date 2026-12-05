@@ -28,10 +28,10 @@ There's a deal [{{< param title >}}]({{< param buyurl >}})  here:
 
 ℹ️:
 
-- Vermindert de zichtbaarheid van striae, zonnevlekken en pigmentvlekken
 - Lichte textuur
-- Eenmaal per dag aanbrengen op doelgebied
 - Zichtbaar verminderde vlekken in 4 weken*
+- Eenmaal per dag aanbrengen op doelgebied
+- Vermindert de zichtbaarheid van striae, zonnevlekken en pigmentvlekken
 - 48u hydratatie
 
 [🛒 Buy it now!!]({{< param buyurl >}})

@@ -30,8 +30,8 @@ You can find [{{< param title >}}]({{< param buyurl >}}) with a discount here:
 
 - Ademend mesh-weefsel, bovenmateriaal van leer, waterdichte en ademende Omni-Tech-constructie met verzegelde naden
 - Lichte Techlite-tussenzool voor langdurig comfort, superieure demping en hoog energierendement
-- Klittenbandsluiting
 - Omni-Grip niet-markerend tractierubber
+- Klittenbandsluiting
 
 [🛒 Buy it!!]({{< param buyurl >}})
 {{<world>}}B0CLWNT4HS{{</world>}}

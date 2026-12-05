@@ -28,9 +28,9 @@ You can find [{{< param title >}}]({{< param buyurl >}}) with a discount here:
 
 ℹ️:
 
+- Eenmaal afgedrukt, gemarkeerd en ondertekend kunnen deze documenten niet worden vervalst. 115 g/m². Kleur: Spiraalblauw.
 - 115 g/m² papier met spiraalvormig ontwerp op het frame
 - Blauw gecertificeerd papier in a4-formaat
-- Eenmaal afgedrukt, gemarkeerd en ondertekend kunnen deze documenten niet worden vervalst. 115 g/m². Kleur: Spiraalblauw.
 - Elke verpakking bevat 25 vellen
 
 [🛒 Buy it!!]({{< param buyurl >}})

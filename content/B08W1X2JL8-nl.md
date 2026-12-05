@@ -28,8 +28,8 @@ You can find [{{< param title >}}]({{< param buyurl >}}) with a discount here:
 
 ℹ️:
 
-- Met dit siliconenhoesje heb je meer grip op je games
 - Wasbaar en dus eenvoudig schoon te maken
+- Met dit siliconenhoesje heb je meer grip op je games
 - Alle knoppen en aansluitingen zijn volledig toegankelijk bij gebruik van dit hoesje
 - Bescherm je controller tegen krassen en geef er een persoonlijke draai aan
 

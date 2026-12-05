@@ -28,14 +28,14 @@ You can find [{{< param title >}}]({{< param buyurl >}}) with a discount here:
 
 ℹ️:
 
-- Waterafstotende stof
-- Kinbeschermer
-- Handzakken met ritssluiting
-- Verstelbare zoom met trekkoord.
 - Omni-Shield geavanceerde afstotendheid sluit spatten en vlekken uit geavanceerde afstotendheid
 - Elastische manchetten
+- Handzakken met ritssluiting
+- Kinbeschermer
 - 100% gerecycled polyester Thermarator isolatie
 - Omni-Heat thermisch reflecterend
+- Waterafstotende stof
+- Verstelbare zoom met trekkoord.
 
 [🛒 Buy it!!]({{< param buyurl >}})
 {{<world>}}B0CN3W7FQ9{{</world>}}

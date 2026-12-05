@@ -28,10 +28,10 @@ There's a deal [{{< param title >}}]({{< param buyurl >}})  here:
 
 ℹ️:
 
-- Geschikt voor vrouwen vanaf 35 jaar, extra geschikt voor de rijpere huid
-- Geeft de huid aanzienlijk meer volume en stevigheid
 - Vermindert zichtbaar rimpels, lijntjes en kraaienpootjes
 - Verrijkt met hyaluronzuur en fibroxyl
+- Geschikt voor vrouwen vanaf 35 jaar, extra geschikt voor de rijpere huid
+- Geeft de huid aanzienlijk meer volume en stevigheid
 
 [🛒 Buy it now!!]({{< param buyurl >}})
 {{<world>}}B07R85SX6C{{</world>}}

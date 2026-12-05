@@ -28,10 +28,10 @@ You can find [{{< param title >}}]({{< param buyurl >}}) with a discount here:
 
 ℹ️:
 
+- Geschikt voor alle huidtypes
+- De huid voelt intens gehydrateerd en oogt frisser
 - Verrijkt met micro-hyaluronzuur voor een stevigere huid
 - Vult zichtbaar rimpels en slaaplijntjes en maakt de huid voller
-- De huid voelt intens gehydrateerd en oogt frisser
-- Geschikt voor alle huidtypes
 - voor vrouwen vanaf 35 jaar
 
 [🛒 Buy it!!]({{< param buyurl >}})

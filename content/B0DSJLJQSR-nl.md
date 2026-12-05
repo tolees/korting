@@ -28,10 +28,10 @@ You've got [{{< param title >}}]({{< param buyurl >}}) at the following link:
 
 ℹ️:
 
-- NAVULBARE shampooverpakking van 250ml - 60% minder plastic**
 - RESULTAAT: tot 8 weken lang voeding*
-- MARULA- EN CAMELIA-OLIE: natuurlijke oliën voor zacht haar
+- NAVULBARE shampooverpakking van 250ml - 60% minder plastic**
 - VOOR DROOG HAAR: intensieve voeding
+- MARULA- EN CAMELIA-OLIE: natuurlijke oliën voor zacht haar
 - LANGDURIGE VERZORGING: voedt tot 8 weken*
 
 [🛒 Check the deal!!]({{< param buyurl >}})

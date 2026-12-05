@@ -28,9 +28,9 @@ There's a deal [{{< param title >}}]({{< param buyurl >}})  here:
 
 ℹ️:
 
-- De textuur is vloeibaarder dan een klassieke zonnebrandcrème*.
-- Hypoallergeen en parfumvrij.
 - De bescherming van een zonnebrand met de huidvoordelen van een serum.
+- Hypoallergeen en parfumvrij.
+- De textuur is vloeibaarder dan een klassieke zonnebrandcrème*.
 - Niet vet, plakt niet en laat geen witte waas achter. Vegan formule**.
 
 [🛒 Buy it now!!]({{< param buyurl >}})

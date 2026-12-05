@@ -29,8 +29,8 @@ There's a deal [{{< param title >}}]({{< param buyurl >}})  here:
 ℹ️:
 
 - Platform: SWITCH
-- It Takes Two
 - Edition: Standard
+- It Takes Two
 
 [🛒 Buy it now!!]({{< param buyurl >}})
 {{<world>}}B0BFB35MNK{{</world>}}

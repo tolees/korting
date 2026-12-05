@@ -28,8 +28,8 @@ There's a deal [{{< param title >}}]({{< param buyurl >}})  here:
 
 ℹ️:
 
-- Product inhoud: Oogpotlood
 - Merk: Clinique
+- Product inhoud: Oogpotlood
 - Soort product: Make up
 
 [🛒 Buy it now!!]({{< param buyurl >}})

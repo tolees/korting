@@ -28,9 +28,9 @@ You can find [{{< param title >}}]({{< param buyurl >}}) with a discount here:
 
 ℹ️:
 
-- Niet-vette vochtinbrengende crème voor heren, trekt snel in
 - Een dagelijkse vochtinbrengende crème die 24 uur per dag hydrateert
 - Met vitamine C en guarana
+- Niet-vette vochtinbrengende crème voor heren, trekt snel in
 - Bestrijdt droogheid, strakheid en ruwheid
 
 [🛒 Buy it!!]({{< param buyurl >}})

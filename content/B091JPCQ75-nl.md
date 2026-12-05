@@ -28,14 +28,14 @@ You can find [{{< param title >}}]({{< param buyurl >}}) with a discount here:
 
 ℹ️:
 
-- VOEDING: 5 x AG3/LR41 batterijen (meegeleverd).
+- Garantie: 2 jaar.
 - 20 Harry Potter afbeeldingen om te projecteren, waar je ook wilt
-- Aanpasbare armband, perfect voor kleine polsen
 - Beweegbare ring om afbeeldingen te projecteren
 - Communiceer met je vrienden door het verzenden van gecodeerde berichten door middel van je projecties
+- VOEDING: 5 x AG3/LR41 batterijen (meegeleverd).
 - Vanaf 3 jaar
-- Garantie: 2 jaar.
 - Weergave van datum en tijd
+- Aanpasbare armband, perfect voor kleine polsen
 
 [🛒 Buy it!!]({{< param buyurl >}})
 {{<world>}}B091JPCQ75{{</world>}}

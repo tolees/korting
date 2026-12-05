@@ -28,10 +28,10 @@ You've got [{{< param title >}}]({{< param buyurl >}}) at the following link:
 
 ℹ️:
 
-- Je haar wordt intens gevoed, oogt gezond en heeft een schitterende glans
 - Formule van 94% natuurlijke oorsprong
-- Zonder siliconen, voor een natuurlijk gevoel
+- Je haar wordt intens gevoed, oogt gezond en heeft een schitterende glans
 - Speciaal ontwikkeld voor droog en dof haar
+- Zonder siliconen, voor een natuurlijk gevoel
 - Eerlijk verhandelde biologische arganolie uit Marokko
 
 [🛒 Check the deal!!]({{< param buyurl >}})

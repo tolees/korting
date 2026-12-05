@@ -28,12 +28,12 @@ You can find [{{< param title >}}]({{< param buyurl >}}) with a discount here:
 
 ℹ️:
 
-- Hakvorm: plat
-- Sluiting: rubber
 - Waterbestendig
 - Schoenbreedte: medium
-- Bovenmateriaal: suède
+- Sluiting: rubber
+- Hakvorm: plat
 - Binnenmateriaal: synthetisch
+- Bovenmateriaal: suède
 
 [🛒 Buy it!!]({{< param buyurl >}})
 {{<world>}}B09N7NPKKZ{{</world>}}
