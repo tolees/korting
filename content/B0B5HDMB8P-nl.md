@@ -28,10 +28,10 @@ You can find [{{< param title >}}]({{< param buyurl >}}) with a discount here:
 
 ℹ️:
 
-- Duurzame buitenschaal
 - Gemakkelijk te onderhouden
-- Ultradun ontwerp
 - Soft, Perforated Foam
+- Duurzame buitenschaal
+- Ultradun ontwerp
 
 [🛒 Buy it!!]({{< param buyurl >}})
 {{<world>}}B0B5HDMB8P{{</world>}}

@@ -30,9 +30,9 @@ You can find [{{< param title >}}]({{< param buyurl >}}) with a discount here:
 
 - Manchetten aan de enkels
 - Trekkoord
-- Warming Materiaal Stof
 - Voering met fleece Touch
 - bedoeld voor alle leeftijden
+- Warming Materiaal Stof
 
 [🛒 Buy it!!]({{< param buyurl >}})
 {{<world>}}B08R3TLW2W{{</world>}}

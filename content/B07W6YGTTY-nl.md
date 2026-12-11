@@ -29,8 +29,8 @@ You can find [{{< param title >}}]({{< param buyurl >}}) with a discount here:
 ℹ️:
 
 - jas
-- Nike biedt innovatieve producten, ervaringen en diensten om atleten te inspireren
 - Park20 regenjas
+- Nike biedt innovatieve producten, ervaringen en diensten om atleten te inspireren
 - 100% polyester
 
 [🛒 Buy it!!]({{< param buyurl >}})

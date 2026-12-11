@@ -29,9 +29,9 @@ You've got [{{< param title >}}]({{< param buyurl >}}) at the following link:
 ℹ️:
 
 - Compleet met contrasterende Bordeaux broek met een comfortabele elastische tailleband.
-- Een comfortabel grijs Zweinstein shirt met gouden glitter details.
-- Harry Potter pyjama voor vrouwen.
 - Officieel erkende Harry Potter merchandise.
+- Harry Potter pyjama voor vrouwen.
+- Een comfortabel grijs Zweinstein shirt met gouden glitter details.
 
 [🛒 Check the deal!!]({{< param buyurl >}})
 {{<world>}}B07JZ5YQRH{{</world>}}

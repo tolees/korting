@@ -28,11 +28,11 @@ There's a deal [{{< param title >}}]({{< param buyurl >}})  here:
 
 ℹ️:
 
-- Met huididentieke Q10 en creatine
 - Verstevigt de huid
+- Geschikt voor alle huidtypen
 - Voedt en hydrateert tot wel 24 uur lang
 - Beschermt effectief met SPF 30
-- Geschikt voor alle huidtypen
+- Met huididentieke Q10 en creatine
 
 [🛒 Buy it now!!]({{< param buyurl >}})
 {{<world>}}B089HBWKDB{{</world>}}

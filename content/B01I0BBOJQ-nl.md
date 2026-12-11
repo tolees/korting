@@ -28,11 +28,11 @@ You can find [{{< param title >}}]({{< param buyurl >}}) with a discount here:
 
 ℹ️:
 
-- Lichtgewicht
+- Extra duurzame ingrediënten
 - Goede grip
+- Lichtgewicht
 - Flexibel
 - Gemakkelijk te monteren
-- Extra duurzame ingrediënten
 
 [🛒 Buy it!!]({{< param buyurl >}})
 {{<world>}}B01I0BBOJQ{{</world>}}

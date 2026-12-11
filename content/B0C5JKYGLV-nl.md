@@ -28,13 +28,13 @@ There's a deal [{{< param title >}}]({{< param buyurl >}})  here:
 
 ℹ️:
 
-- De stem van RoboCop is ingesproken door de oorspronkelijke acteur, Peter Weller
-- Warmtesensor, nachtvisie en andere robotupgrades om te gebruiken in gevechten en tijdens onderzoeken
 - Meerdere eindes mogelijk op basis van de keuzes van de spelers
 - Twintig wapens die kunnen worden buitgemaakt van vijanden
 - Halfopen levels met nevenmissies om te voltooien
-- Een skilltree om je vaardigheden te verbeteren naarmate je verder komt in de game
 - Gameplay die zich kan meten met de beste FPS-games en vol onvergetelijke actiescènes
+- Warmtesensor, nachtvisie en andere robotupgrades om te gebruiken in gevechten en tijdens onderzoeken
+- De stem van RoboCop is ingesproken door de oorspronkelijke acteur, Peter Weller
+- Een skilltree om je vaardigheden te verbeteren naarmate je verder komt in de game
 
 [🛒 Buy it now!!]({{< param buyurl >}})
 {{<world>}}B0C5JKYGLV{{</world>}}

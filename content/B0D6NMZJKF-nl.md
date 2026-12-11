@@ -29,8 +29,8 @@ You've got [{{< param title >}}]({{< param buyurl >}}) at the following link:
 ℹ️:
 
 - Aangenaam om te dragen
-- Deze stijl is duurzaam geproduceerd
 - het zorgt voor een optimale pasvorm
+- Deze stijl is duurzaam geproduceerd
 - Dit is een authentiek en origineel product. Geox
 
 [🛒 Check the deal!!]({{< param buyurl >}})

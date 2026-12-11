@@ -29,8 +29,8 @@ There's a deal [{{< param title >}}]({{< param buyurl >}})  here:
 ℹ️:
 
 - Merk: Laura Biagiotti
-- Mooie aanwinst voor ieders persoonlijke verzorgingskit
 - Elke dag mooi voelen
+- Mooie aanwinst voor ieders persoonlijke verzorgingskit
 
 [🛒 Buy it now!!]({{< param buyurl >}})
 {{<world>}}B000RO2ZUM{{</world>}}

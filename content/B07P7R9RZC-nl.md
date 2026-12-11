@@ -28,9 +28,9 @@ There's a deal [{{< param title >}}]({{< param buyurl >}})  here:
 
 ℹ️:
 
+- Bovenmateriaal: patent leer
 - Sluiting: rubber
 - Binnenmateriaal: synthetisch
-- Bovenmateriaal: patent leer
 - Hakvorm: plat
 
 [🛒 Buy it now!!]({{< param buyurl >}})

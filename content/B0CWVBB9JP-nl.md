@@ -28,8 +28,8 @@ You've got [{{< param title >}}]({{< param buyurl >}}) at the following link:
 
 ℹ️:
 
-- Kleur: Goud
 - Stijl: Oorstekers
+- Kleur: Goud
 - Merk: Pandora
 
 [🛒 Check the deal!!]({{< param buyurl >}})

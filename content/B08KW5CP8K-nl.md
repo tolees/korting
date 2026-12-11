@@ -28,10 +28,10 @@ You've got [{{< param title >}}]({{< param buyurl >}}) at the following link:
 
 ℹ️:
 
-- Officieel gelicentieerde Lego Ninjago-merchandise
 - Compleet met een Shurikens ritstrekker en een Lego-logo op de arm
-- Maak je klaar om het Skullin-leger te verslaan!
 - Kinder Lego Ninjago Onesie
+- Maak je klaar om het Skullin-leger te verslaan!
+- Officieel gelicentieerde Lego Ninjago-merchandise
 - Een zwarte all-in-one pyjama met Ninjas Kai, Jay, Lloyd en Cole met het iconische throwing star-logo en de tekst Ninjago geborduurd
 
 [🛒 Check the deal!!]({{< param buyurl >}})

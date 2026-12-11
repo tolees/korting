@@ -28,11 +28,11 @@ There's a deal [{{< param title >}}]({{< param buyurl >}})  here:
 
 ℹ️:
 
-- Met trekkoord kun je je afdekking aanpassen.
 - normale snit
+- Met trekkoord kun je je afdekking aanpassen.
+- Fleecestof voelt zacht en warm.
 - Kangoeroezak aan de voorkant
 - fleece binnenvoering
-- Fleecestof voelt zacht en warm.
 
 [🛒 Buy it now!!]({{< param buyurl >}})
 {{<world>}}B08R6CW2R1{{</world>}}

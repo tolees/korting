@@ -29,8 +29,8 @@ You can find [{{< param title >}}]({{< param buyurl >}}) with a discount here:
 ℹ️:
 
 - Vult zichtbaar rimpels en slaaplijntjes en maakt de huid voller
-- Verrijkt met micro-hyaluronzuur voor een stevigere huid
 - voor vrouwen vanaf 35 jaar
+- Verrijkt met micro-hyaluronzuur voor een stevigere huid
 - Geschikt voor alle huidtypes
 - De huid voelt intens gehydrateerd en oogt frisser
 

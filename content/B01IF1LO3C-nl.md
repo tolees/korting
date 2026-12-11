@@ -30,8 +30,8 @@ There's a deal [{{< param title >}}]({{< param buyurl >}})  here:
 
 - Materiaal: 925 sterling zilver, gepolijst
 - Formaat: 11 x 12 mm
-- Stenen: bezet met twee hartvormige roze kubische zirkonia in kozijnzetting
 - Kleur: zilver
+- Stenen: bezet met twee hartvormige roze kubische zirkonia in kozijnzetting
 - Met schroefdraad binnen/gravure "Sister"
 
 [🛒 Buy it now!!]({{< param buyurl >}})

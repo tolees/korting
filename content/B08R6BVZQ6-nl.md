@@ -29,10 +29,10 @@ There's a deal [{{< param title >}}]({{< param buyurl >}})  here:
 ℹ️:
 
 - Capuchon met trekkoord kun je je hoes aanpassen.
-- Kangoeroezak aan de voorkant
+- fleece binnenvoering
 - Fleece stof voelt zacht en warm aan.
 - normale snit
-- fleece binnenvoering
+- Kangoeroezak aan de voorkant
 
 [🛒 Buy it now!!]({{< param buyurl >}})
 {{<world>}}B08R6BVZQ6{{</world>}}

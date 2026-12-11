@@ -28,11 +28,11 @@ You can find [{{< param title >}}]({{< param buyurl >}}) with a discount here:
 
 ℹ️:
 
-- Mengt zich met jouw haarkleur zonder kleurverschil
+- Natuurlijk ogend kleurresultaat
 - Uitwasbaar met shampoo
 - Uitwasbare uitgroeispray om uitgroei mee te camoufleren
-- Natuurlijk ogend kleurresultaat
 - Makkelijk en snel aan te brengen dankzij het spraysysteem
+- Mengt zich met jouw haarkleur zonder kleurverschil
 
 [🛒 Buy it!!]({{< param buyurl >}})
 {{<world>}}B01N7LSNH8{{</world>}}
