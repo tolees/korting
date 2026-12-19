@@ -28,10 +28,10 @@ You can find [{{< param title >}}]({{< param buyurl >}}) with a discount here:
 
 ℹ️:
 
-- sluiting type: Pull On
-- Comfortabel voetbed voor de hele dag dragen
 - stijl: Sandalen
+- sluiting type: Pull On
 - Lederen bovenwerk
+- Comfortabel voetbed voor de hele dag dragen
 - buitenmateriaal: Overig leer
 
 [🛒 Buy it!!]({{< param buyurl >}})

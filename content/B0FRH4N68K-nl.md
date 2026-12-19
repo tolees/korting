@@ -28,10 +28,10 @@ You've got [{{< param title >}}]({{< param buyurl >}}) at the following link:
 
 ℹ️:
 
+- Eerlijk verhandelde biologische arganolie uit Marokko
+- Formule van 94% natuurlijke oorsprong
 - Je haar wordt intens gevoed, oogt gezond en heeft een schitterende glans
 - Zonder siliconen, voor een natuurlijk gevoel
-- Formule van 94% natuurlijke oorsprong
-- Eerlijk verhandelde biologische arganolie uit Marokko
 - Speciaal ontwikkeld voor droog en dof haar
 
 [🛒 Check the deal!!]({{< param buyurl >}})

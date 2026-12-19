@@ -28,9 +28,9 @@ You've got [{{< param title >}}]({{< param buyurl >}}) at the following link:
 
 ℹ️:
 
+- Dankzij het flexibele materiaal compatibel met brillen
 - Omni-Heat-binnenvoering met thermische reflectie voor meer warmte
 - Discrete en efficiënte oorwarmer, een stijlvolle look bij outdoorsporten
-- Dankzij het flexibele materiaal compatibel met brillen
 - Inhoud: 1 x Columbia Unisex Trail Shaker hoofdband, 100% polyester, kleur: zwart, maat: S/M, 1862561
 - Opmerkelijke keuze aan contrasterende kleuren, elk veelzijdig combineerbaar
 

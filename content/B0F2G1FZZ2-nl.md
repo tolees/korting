@@ -29,11 +29,11 @@ There's a deal [{{< param title >}}]({{< param buyurl >}})  here:
 ℹ️:
 
 - -53% haarscheuren
-- Acacia-, manuka- & lavendel honing
 - Refill Shampoo - Hervulbare navulverpakking
-- Minder plastic*, m€€r voordeel
 - 94% minder gespleten punten
+- Minder plastic*, m€€r voordeel
 - 10x minder haarbreuk
+- Acacia-, manuka- & lavendel honing
 
 [🛒 Buy it now!!]({{< param buyurl >}})
 {{<world>}}B0F2G1FZZ2{{</world>}}

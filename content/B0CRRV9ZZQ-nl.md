@@ -28,11 +28,11 @@ You've got [{{< param title >}}]({{< param buyurl >}}) at the following link:
 
 ℹ️:
 
-- Lengte: 3.3m
 - Geweldig voor muren, ramen of deuropeningen.
-- Materiaal: Papier
-- Wimpel vlaggen met Pikachu, bliksem en poke balls vlaggen.
 - Pokémon, ik moet ze allemaal vangen en een episch verjaardagsfeestje geven!
+- Wimpel vlaggen met Pikachu, bliksem en poke balls vlaggen.
+- Lengte: 3.3m
+- Materiaal: Papier
 
 [🛒 Check the deal!!]({{< param buyurl >}})
 {{<world>}}B0CRRV9ZZQ{{</world>}}

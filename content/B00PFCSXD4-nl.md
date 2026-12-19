@@ -28,11 +28,11 @@ You can find [{{< param title >}}]({{< param buyurl >}}) with a discount here:
 
 ℹ️:
 
+- Borstel om laagjes te onthullen
+- volume geven en het uiterlijk van langere wimpers definiëren
+- lagen kunnen worden opgebouwd zonder te klonteren
 - 9
 - formule met vloeibare inkt
-- volume geven en het uiterlijk van langere wimpers definiëren
-- Borstel om laagjes te onthullen
-- lagen kunnen worden opgebouwd zonder te klonteren
 
 [🛒 Buy it!!]({{< param buyurl >}})
 {{<world>}}B00PFCSXD4{{</world>}}

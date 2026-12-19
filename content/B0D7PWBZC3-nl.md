@@ -29,10 +29,10 @@ You can find [{{< param title >}}]({{< param buyurl >}}) with a discount here:
 ℹ️:
 
 - 40 nieuwe en leuke nummers voor iedereen
-- Workout-modus voor fitnessfanaten
 - Één platform met alle content
-- Makkelijk of intens, kies je uitdaging
 - Doe het hele jaar door mee aan seizoensgebonden thema-evenementen met nieuwe en spannende nummers
+- Makkelijk of intens, kies je uitdaging
+- Workout-modus voor fitnessfanaten
 
 [🛒 Buy it!!]({{< param buyurl >}})
 {{<world>}}B0D7PWBZC3{{</world>}}

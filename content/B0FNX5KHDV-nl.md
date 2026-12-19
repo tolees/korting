@@ -28,11 +28,11 @@ There's a deal [{{< param title >}}]({{< param buyurl >}})  here:
 
 ℹ️:
 
-- Intense, langhoudende kleur
-- Tot 100% grijsdekking
-- Verbetert zichtbaar de haarkwaliteit met verzorgende formule
-- Permanente haarkleuring zonder ammoniak voor een aangename geur
 - Kleurcrème op basis van 60% oliën
+- Intense, langhoudende kleur
+- Permanente haarkleuring zonder ammoniak voor een aangename geur
+- Verbetert zichtbaar de haarkwaliteit met verzorgende formule
+- Tot 100% grijsdekking
 
 [🛒 Buy it now!!]({{< param buyurl >}})
 {{<world>}}B0FNX5KHDV{{</world>}}

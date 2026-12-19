@@ -28,11 +28,11 @@ There's a deal [{{< param title >}}]({{< param buyurl >}})  here:
 
 ℹ️:
 
-- Waterbestendige formule
-- Beschermt onmiddellijk tegen UVA/UVB-stralen
-- Onmiddellijk bescherming tegen verbranding en vroegtijdige huidveroudering
 - Formule is licht, niet-vettig en bevat geen zelfbruiner
+- Beschermt onmiddellijk tegen UVA/UVB-stralen
+- Waterbestendige formule
 - Bewezen melanine activering
+- Onmiddellijk bescherming tegen verbranding en vroegtijdige huidveroudering
 
 [🛒 Buy it now!!]({{< param buyurl >}})
 {{<world>}}B089HBLNV9{{</world>}}

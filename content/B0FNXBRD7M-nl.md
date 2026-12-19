@@ -28,11 +28,11 @@ You can find [{{< param title >}}]({{< param buyurl >}}) with a discount here:
 
 ℹ️:
 
-- Waterresistent
+- Transparante textuur
 - Mist met SPF 30
 - Hydrateert de huid en geeft een verfrissend gevoel
-- Transparante textuur
 - Beschermt tegen UVA- en UVB-straling
+- Waterresistent
 
 [🛒 Buy it!!]({{< param buyurl >}})
 {{<world>}}B0FNXBRD7M{{</world>}}

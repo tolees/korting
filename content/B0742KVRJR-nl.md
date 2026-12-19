@@ -29,8 +29,8 @@ You can find [{{< param title >}}]({{< param buyurl >}}) with a discount here:
 ℹ️:
 
 - Transferraten: lezen tot 320 MB/s, schrijven tot 100 MB/s
-- Stroomvoorziening via USB 3.0 aansluiting (achterwaarts compatibel)
 - Schokbestendig
+- Stroomvoorziening via USB 3.0 aansluiting (achterwaarts compatibel)
 - Geruisloze werking, laag stroomverbruik
 - Inhoud: externe SSD, USB 3.0 kabel
 

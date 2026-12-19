@@ -29,8 +29,8 @@ You've got [{{< param title >}}]({{< param buyurl >}}) at the following link:
 ℹ️:
 
 - Een zwarte all-in-one pyjama met Ninjas Kai, Jay, Lloyd en Cole met het iconische throwing star-logo en de tekst Ninjago geborduurd
-- Officieel gelicentieerde Lego Ninjago-merchandise
 - Compleet met een Shurikens ritstrekker en een Lego-logo op de arm
+- Officieel gelicentieerde Lego Ninjago-merchandise
 - Kinder Lego Ninjago Onesie
 - Maak je klaar om het Skullin-leger te verslaan!
 

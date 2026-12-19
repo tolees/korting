@@ -29,9 +29,9 @@ There's a deal [{{< param title >}}]({{< param buyurl >}})  here:
 ℹ️:
 
 - Hakhoogte: 2 cm
-- Gemakkelijk te dragen, voor ongeëvenaard comfort.
-- De gepatenteerde Geox-systemen garanderen de ademende werking van de buitenzool, zodat de voet comfortabel blijft.
 - Schoeisel zonder sluiting
+- De gepatenteerde Geox-systemen garanderen de ademende werking van de buitenzool, zodat de voet comfortabel blijft.
+- Gemakkelijk te dragen, voor ongeëvenaard comfort.
 
 [🛒 Buy it now!!]({{< param buyurl >}})
 {{<world>}}B07LFZM7LV{{</world>}}

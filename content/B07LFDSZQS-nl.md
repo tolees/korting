@@ -28,10 +28,10 @@ You can find [{{< param title >}}]({{< param buyurl >}}) with a discount here:
 
 ℹ️:
 
-- Met het optimale stretchaandeel voor draagcomfort in het dagelijks leven
-- Dit is een origineel Levis product
-- De perfecte keuze voor een normaal tot sportief figuur
 - Jeans met klassieke rechte pasvorm
+- Dit is een origineel Levis product
+- Met het optimale stretchaandeel voor draagcomfort in het dagelijks leven
+- De perfecte keuze voor een normaal tot sportief figuur
 - Wij werken samen met het Better Cotton Initiative om de katoenteelt wereldwijd te verbeteren. Dit is een origineel Levis product
 
 [🛒 Buy it!!]({{< param buyurl >}})

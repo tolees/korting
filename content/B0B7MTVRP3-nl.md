@@ -28,11 +28,11 @@ You can find [{{< param title >}}]({{< param buyurl >}}) with a discount here:
 
 ℹ️:
 
-- Beschermt tegen haarbreuk en gespleten punten
-- Verbetert en versterkt de haarlengtes
-- Geef het haar glans
-- Verrijkt met plantaardige Keratine, vitamines en Castor olie
 - Beschermt tegen haarbreuk
+- Verrijkt met plantaardige Keratine, vitamines en Castor olie
+- Beschermt tegen haarbreuk en gespleten punten
+- Geef het haar glans
+- Verbetert en versterkt de haarlengtes
 
 [🛒 Buy it!!]({{< param buyurl >}})
 {{<world>}}B0B7MTVRP3{{</world>}}

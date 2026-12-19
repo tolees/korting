@@ -28,11 +28,11 @@ There's a deal [{{< param title >}}]({{< param buyurl >}})  here:
 
 ℹ️:
 
+- NAVULBARE shampooverpakking van 250ml - 60% minder plastic**
 - GESCHIKT voor verzwakt, futloos haar
-- RESULTAAT: Gehydrateerd haar dat vocht langer vasthoudt en het haar een gezonde glans geeft.
 - LORÉAL PARIS ELVIVE HYDRA HYALURONIC Shampoo Refill
 - VERRIJKT MET Hyaluronzuur
-- NAVULBARE shampooverpakking van 250ml - 60% minder plastic**
+- RESULTAAT: Gehydrateerd haar dat vocht langer vasthoudt en het haar een gezonde glans geeft.
 
 [🛒 Buy it now!!]({{< param buyurl >}})
 {{<world>}}B0DSJMB2HV{{</world>}}

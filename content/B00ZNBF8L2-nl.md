@@ -28,8 +28,8 @@ You can find [{{< param title >}}]({{< param buyurl >}}) with a discount here:
 
 ℹ️:
 
-- Verwijdert waterproof make-up
 - Laat geen vet laagje achter
+- Verwijdert waterproof make-up
 - Geschikt voor de gevoelige huid
 
 [🛒 Buy it!!]({{< param buyurl >}})

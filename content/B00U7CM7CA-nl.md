@@ -28,11 +28,11 @@ There's a deal [{{< param title >}}]({{< param buyurl >}})  here:
 
 ℹ️:
 
-- Gemakkelijk aanpasbare pasvorm, dankzij de vetersluiting.
 - De gepatenteerde Geox-systemen garanderen de ademende werking van de buitenzool, zodat de voet comfortabel blijft.
-- Schoeisel dat optimale warmte-isolatie biedt.
-- Amphibiox-technologie maakt het bovenwerk waterdicht, voor superieure bescherming in alle weersomstandigheden
+- Gemakkelijk aanpasbare pasvorm, dankzij de vetersluiting.
 - Lichtgewicht schoeisel voor meer bewegingsvrijheid.
+- Amphibiox-technologie maakt het bovenwerk waterdicht, voor superieure bescherming in alle weersomstandigheden
+- Schoeisel dat optimale warmte-isolatie biedt.
 - Uitneembare binnenzool
 
 [🛒 Buy it now!!]({{< param buyurl >}})

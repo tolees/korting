@@ -28,11 +28,11 @@ You've got [{{< param title >}}]({{< param buyurl >}}) at the following link:
 
 ℹ️:
 
-- Langhoudende mascara.
+- Formule verrijkt met collageen en extreem zwarte pigmenten.
 - Op maat gemaakte waterdichte mascara voor extreem volume.
 - Zigzagvezelborstel die alle wimpers vangt.
+- Langhoudende mascara.
 - Vermenigvuldigd wimpers zonder klonteren.
-- Formule verrijkt met collageen en extreem zwarte pigmenten.
 
 [🛒 Check the deal!!]({{< param buyurl >}})
 {{<world>}}B09TRRMQSR{{</world>}}
