@@ -28,11 +28,11 @@ There's a deal [{{< param title >}}]({{< param buyurl >}})  here:
 
 ℹ️:
 
+- Buitenzool/Kenmerken: Gestikte rubberen buitenzool voor duurzaamheid en goede grip
+- Voering: 64% Stof (60% Nylon - 40% PU) 36% Stof (100% Gerecycled PET)
+- Klittenbandsluitsysteem voor eenvoudige pasvorm
 - Bovenwerk: Kalfsleer / Technische stof
 - Kleur: Zwart
-- Klittenbandsluitsysteem voor eenvoudige pasvorm
-- Voering: 64% Stof (60% Nylon - 40% PU) 36% Stof (100% Gerecycled PET)
-- Buitenzool/Kenmerken: Gestikte rubberen buitenzool voor duurzaamheid en goede grip
 
 [🛒 Buy it now!!]({{< param buyurl >}})
 {{<world>}}B00HZCLXJ8{{</world>}}

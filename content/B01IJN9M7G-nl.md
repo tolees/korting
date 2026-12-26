@@ -30,8 +30,8 @@ There's a deal [{{< param title >}}]({{< param buyurl >}})  here:
 
 - sluiting type: Pull On
 - buitenmateriaal: Overig leer
-- stijl: Sandalen
 - Comfortabel voetbed voor de hele dag dragen
+- stijl: Sandalen
 - Lederen bovenwerk
 
 [🛒 Buy it now!!]({{< param buyurl >}})

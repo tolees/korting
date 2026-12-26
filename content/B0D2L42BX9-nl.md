@@ -28,15 +28,15 @@ There's a deal [{{< param title >}}]({{< param buyurl >}})  here:
 
 ℹ️:
 
-- Batterijen inbegrepen: True
-- Draadloze netwerktechnologie: wifi
-- Inclusief componenten: USB-kabel
-- realme Smartphone GT 6T 256GB 8GB Razor Green EU
+- Opslagcapaciteit: 256,0 GB
 - Transportbeperkingen: {modes:["AIR", "GROUND], eval_attrs:{{4AEA6u6jgYPen4a+nN6ahI6RaGF6bWF0U3ltYm9sVGFibGWFIQGIIV7ep7vdskg/7Cj1wo9cKbNxXa9xOK" Xdsk" Xdsk" HAt. XwAAAAAALNxNaNxX+NxMw ==}}}
 - Besturingssysteem: Android
-- Cellular-technologie: 5G
+- Batterijen inbegrepen: True
 - Draadloze provider: all-carriers
-- Opslagcapaciteit: 256,0 GB
+- Inclusief componenten: USB-kabel
+- Cellular-technologie: 5G
+- Draadloze netwerktechnologie: wifi
+- realme Smartphone GT 6T 256GB 8GB Razor Green EU
 
 [🛒 Buy it now!!]({{< param buyurl >}})
 {{<world>}}B0D2L42BX9{{</world>}}

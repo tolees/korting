@@ -28,11 +28,11 @@ There's a deal [{{< param title >}}]({{< param buyurl >}})  here:
 
 ℹ️:
 
+- Natuurlijk ogend kleurresultaat
+- Uitwasbare uitgroeispray om uitgroei mee te camoufleren
 - Mengt zich met jouw haarkleur zonder kleurverschil
 - Uitwasbaar met shampoo
 - Makkelijk en snel aan te brengen dankzij het spraysysteem
-- Natuurlijk ogend kleurresultaat
-- Uitwasbare uitgroeispray om uitgroei mee te camoufleren
 
 [🛒 Buy it now!!]({{< param buyurl >}})
 {{<world>}}B01FPEADI4{{</world>}}

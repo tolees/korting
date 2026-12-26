@@ -31,8 +31,8 @@ You've got [{{< param title >}}]({{< param buyurl >}}) at the following link:
 - Wimpel vlaggen met Pikachu, bliksem en poke balls vlaggen.
 - Pokémon, ik moet ze allemaal vangen en een episch verjaardagsfeestje geven!
 - Geweldig voor muren, ramen of deuropeningen.
-- Lengte: 3.3m
 - Materiaal: Papier
+- Lengte: 3.3m
 
 [🛒 Check the deal!!]({{< param buyurl >}})
 {{<world>}}B0CRRV9ZZQ{{</world>}}

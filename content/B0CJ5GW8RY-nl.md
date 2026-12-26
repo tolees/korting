@@ -29,11 +29,11 @@ You can find [{{< param title >}}]({{< param buyurl >}}) with a discount here:
 ℹ️:
 
 - Korte & lange borstelhaartjes voor 1.4x* groter uitziende ogen (*Instrumentele test, 30 personen)
-- Beschikbaar in bruin & zwart
 - Verrijkt met 5% Stretchflex Complex
 - Lengte, seperatie & volume
-- Geschikt voor alle wimpertypes, gevoelige ogen, dragers van contactlenzen
+- Beschikbaar in bruin & zwart
 - Oogheelkundig getest
+- Geschikt voor alle wimpertypes, gevoelige ogen, dragers van contactlenzen
 - Panoramisch volume van hoek tot hoek
 
 [🛒 Buy it!!]({{< param buyurl >}})

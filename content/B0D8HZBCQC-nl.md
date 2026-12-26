@@ -28,10 +28,10 @@ There's a deal [{{< param title >}}]({{< param buyurl >}})  here:
 
 ℹ️:
 
-- Perfect voor elke gelegenheid: of je nu naar kantoor gaat, een avondje uit gaatof gewoon lekker thuis blijft.
-- Nieuwe look, zelfde geur.
-- Deze heerlijke geur is geweldig voor de zomermaanden.
 - Dit is een geweldig cadeau voor een geliefde of voor jezelf.
+- Deze heerlijke geur is geweldig voor de zomermaanden.
+- Nieuwe look, zelfde geur.
+- Perfect voor elke gelegenheid: of je nu naar kantoor gaat, een avondje uit gaatof gewoon lekker thuis blijft.
 - Kleinere verpakking met FSC-certificering.
 
 [🛒 Buy it now!!]({{< param buyurl >}})

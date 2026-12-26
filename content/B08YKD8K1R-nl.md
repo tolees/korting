@@ -28,10 +28,10 @@ There's a deal [{{< param title >}}]({{< param buyurl >}})  here:
 
 ℹ️:
 
-- Bekijk de andere Funko-figuren die aan deze collectie zijn gewijd
-- Funko POP! is het Peoples Choice-speelgoed van het jaar 2018
 - Verzamel ze allemaal!
 - Figuur staat 9 cm en wordt geleverd in een doos met venster
+- Funko POP! is het Peoples Choice-speelgoed van het jaar 2018
+- Bekijk de andere Funko-figuren die aan deze collectie zijn gewijd
 - POP! vinyl van Funko
 
 [🛒 Buy it now!!]({{< param buyurl >}})

@@ -29,10 +29,10 @@ There's a deal [{{< param title >}}]({{< param buyurl >}})  here:
 ℹ️:
 
 - Extra zwarte formule voor een intense look
-- In een beweging aan te brengen door de grote applicator
-- Verrijkt met collageen voor mega volume
 - Langhoudende mascara die tot 24 uur blijft zitten
 - Breng in een zigzaggende beweging aan om wimpers goed te spreiden
+- Verrijkt met collageen voor mega volume
+- In een beweging aan te brengen door de grote applicator
 
 [🛒 Buy it now!!]({{< param buyurl >}})
 {{<world>}}B0077HAQJE{{</world>}}

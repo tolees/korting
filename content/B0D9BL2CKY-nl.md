@@ -28,11 +28,11 @@ There's a deal [{{< param title >}}]({{< param buyurl >}})  here:
 
 ℹ️:
 
-- Onzichtbare finish zonder witte waas.
-- SPF50+ bescherming
-- Voor een gehydrateerde huid
 - Niet plakkerig en niet vettig
+- Voor een gehydrateerde huid
+- SPF50+ bescherming
 - Ultra-lichte formule
+- Onzichtbare finish zonder witte waas.
 
 [🛒 Buy it now!!]({{< param buyurl >}})
 {{<world>}}B0D9BL2CKY{{</world>}}

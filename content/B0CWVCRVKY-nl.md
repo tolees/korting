@@ -28,11 +28,11 @@ You've got [{{< param title >}}]({{< param buyurl >}}) at the following link:
 
 ℹ️:
 
-- Thema: Liefde
 - Sluitingstype: Kreeft
-- Stijl: Ketting
-- Merk: Pandora
 - Kleur: Goud
+- Thema: Liefde
+- Merk: Pandora
+- Stijl: Ketting
 
 [🛒 Check the deal!!]({{< param buyurl >}})
 {{<world>}}B0CWVCRVKY{{</world>}}

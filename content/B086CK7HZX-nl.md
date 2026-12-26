@@ -28,11 +28,11 @@ You've got [{{< param title >}}]({{< param buyurl >}}) at the following link:
 
 ℹ️:
 
-- Beschermt de huid van binnen & buiten
 - Q10 voorkomt en bestrijdt fijne lijntjes, rimpels en pigmentvlekken
+- Hydrateert de huid
 - Beschermt tegen huidveroudering door de zon
 - Beschermt de huid tegen UVA/UVB-stralen
-- Hydrateert de huid
+- Beschermt de huid van binnen & buiten
 
 [🛒 Check the deal!!]({{< param buyurl >}})
 {{<world>}}B086CK7HZX{{</world>}}

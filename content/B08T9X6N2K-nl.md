@@ -29,9 +29,9 @@ You can find [{{< param title >}}]({{< param buyurl >}}) with a discount here:
 ℹ️:
 
 - Fleecestof voelt zacht en warm.
-- Kangoeroezak aan de voorkant
-- capuchon met trekkoord
 - Met trekkoord kun je je afdekking aanpassen.
+- capuchon met trekkoord
+- Kangoeroezak aan de voorkant
 - geborduurde Swoosh
 
 [🛒 Buy it!!]({{< param buyurl >}})

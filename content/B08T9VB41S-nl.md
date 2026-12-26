@@ -28,11 +28,11 @@ You can find [{{< param title >}}]({{< param buyurl >}}) with a discount here:
 
 ℹ️:
 
+- Met trekkoord kun je je afdekking aanpassen.
+- fleece binnenvoering
 - Fleecestof voelt zacht en warm.
 - Kangoeroezak aan de voorkant
 - normale snit
-- fleece binnenvoering
-- Met trekkoord kun je je afdekking aanpassen.
 
 [🛒 Buy it!!]({{< param buyurl >}})
 {{<world>}}B08T9VB41S{{</world>}}

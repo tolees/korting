@@ -29,8 +29,8 @@ You've got [{{< param title >}}]({{< param buyurl >}}) at the following link:
 ℹ️:
 
 - Gemaakt van duurzame materialen
-- Schoenen van het merk Columbia
 - Comfortabel en licht design
+- Schoenen van het merk Columbia
 - Duurzame design zorgt voor lang gebruik
 
 [🛒 Check the deal!!]({{< param buyurl >}})

@@ -29,8 +29,8 @@ There's a deal [{{< param title >}}]({{< param buyurl >}})  here:
 ℹ️:
 
 - Binding aan de kraag voor een afgewerkte look
-- Half-snap-ontwerp voor veelzijdigheid en eenvoudig aan- en uittrekken
 - 100% polyester MTR-filamentvlies 250 g
+- Half-snap-ontwerp voor veelzijdigheid en eenvoudig aan- en uittrekken
 - Lengte middenrug 28,0 in/71,1 cm
 
 [🛒 Buy it now!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ You've got [{{< param title >}}]({{< param buyurl >}}) at the following link:
 
 ℹ️:
 
+- Lichtgewicht
 - Vulling:
 - Flexibel
-- Gemakkelijk te dragen
 - Recycling
-- Lichtgewicht
+- Gemakkelijk te dragen
 
 [🛒 Check the deal!!]({{< param buyurl >}})
 {{<world>}}B09NQQJYMY{{</world>}}

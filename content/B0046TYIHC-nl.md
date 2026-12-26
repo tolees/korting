@@ -28,11 +28,11 @@ You can find [{{< param title >}}]({{< param buyurl >}}) with a discount here:
 
 ℹ️:
 
+- SPF 16
 - Natuurlijke dekking
 - Nieuwe skin-matching technologie: Meer pigmenten. Een preciezere match.
-- SPF 16
-- beschikbaar in 45 tinten
 - Formule verrijkt met hyaluronzuur
+- beschikbaar in 45 tinten
 
 [🛒 Buy it!!]({{< param buyurl >}})
 {{<world>}}B0046TYIHC{{</world>}}

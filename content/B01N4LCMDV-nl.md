@@ -28,10 +28,10 @@ There's a deal [{{< param title >}}]({{< param buyurl >}})  here:
 
 ℹ️:
 
-- Basisnoten: sandelhout, eikenmos, amber en vanille
-- Een geparfumeerde mist met oriëntaalse bloemengeur
 - Verleidelijke mandarijn, sensuele bloemen en zwarte vanille: de perfecte ingrediënten voor een avond vol glamour
 - Hartnoten: perzikbloesem en heliotroopbloesem
+- Een geparfumeerde mist met oriëntaalse bloemengeur
+- Basisnoten: sandelhout, eikenmos, amber en vanille
 - Topnoten: mandarijn, fresia, rabarber, rode appel en ananas
 
 [🛒 Buy it now!!]({{< param buyurl >}})
