@@ -28,10 +28,10 @@ There's a deal [{{< param title >}}]({{< param buyurl >}})  here:
 
 ℹ️:
 
-- 10x minder haarbreuk in slechts 1 minuut*
-- 2x minder gespleten punten in slechts 1 minuut*
 - Zonder siliconen, voor een natuurlijk gevoel
 - 97% natuurlijke oorsprong
+- 10x minder haarbreuk in slechts 1 minuut*
+- 2x minder gespleten punten in slechts 1 minuut*
 - Acacia, Manuka & Lavendel honing
 
 [🛒 Buy it now!!]({{< param buyurl >}})

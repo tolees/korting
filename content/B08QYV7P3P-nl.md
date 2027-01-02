@@ -28,9 +28,9 @@ You've got [{{< param title >}}]({{< param buyurl >}}) at the following link:
 
 ℹ️:
 
-- sport type: Voetbal
-- Fleece stof voelt zacht en warm aan
 - Kangoeroezak aan de voorzijde
+- Fleece stof voelt zacht en warm aan
+- sport type: Voetbal
 - Met trekkoord en capuchon kun je je afdekking aanpassen
 
 [🛒 Check the deal!!]({{< param buyurl >}})

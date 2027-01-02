@@ -28,8 +28,8 @@ You've got [{{< param title >}}]({{< param buyurl >}}) at the following link:
 
 ℹ️:
 
-- Kleurcrème op basis van 60% oliën
 - Permanente haarkleuring zonder ammoniak voor een aangename geur
+- Kleurcrème op basis van 60% oliën
 - Verbetert zichtbaar de haarkwaliteit met verzorgende formule
 - Intense, langhoudende kleur
 - Tot 100% grijsdekking

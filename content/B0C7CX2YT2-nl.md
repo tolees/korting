@@ -29,10 +29,10 @@ There's a deal [{{< param title >}}]({{< param buyurl >}})  here:
 ℹ️:
 
 - Bevat een beschermende crèmekleuring, een zachte pH shampoo en een voedend haarmasker
+- Langdurige kleur en levendig, soepel haar
 - Drievoudige verzorging
 - Universeel passende kleur: staat alle huidskleuren
 - Tot 100% grijsdekking
-- Langdurige kleur en levendig, soepel haar
 
 [🛒 Buy it now!!]({{< param buyurl >}})
 {{<world>}}B0C7CX2YT2{{</world>}}

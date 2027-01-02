@@ -30,9 +30,9 @@ There's a deal [{{< param title >}}]({{< param buyurl >}})  here:
 
 - Extra zwarte kleurformule t.o.v. de Volume Million Lashes Mascara Classic
 - Deze L’Oréal mascara is geschikt voor gevoelige ogen
-- Verrijkt met verzorgende kamille en zwarte orchidee oliën voor zachte wimpers
 - Geeft clean volume en separatie voor een natuurlijk resultaat
 - Uniek borstelontwerp waardoor jouw wimpers verspreid worden voor een open blik
+- Verrijkt met verzorgende kamille en zwarte orchidee oliën voor zachte wimpers
 
 [🛒 Buy it now!!]({{< param buyurl >}})
 {{<world>}}B0044WOFQK{{</world>}}

@@ -28,10 +28,10 @@ There's a deal [{{< param title >}}]({{< param buyurl >}})  here:
 
 ℹ️:
 
-- Geeft een aangename geur
-- Verstevigt de huid zichtbaar
 - Verbetert de elasticiteit van de huid vanaf 10 dagen*
+- Geeft een aangename geur
 - Hydrateert intensief voor 48 uur*
+- Verstevigt de huid zichtbaar
 - Met 99,5% pure Q10 + vitamine C
 
 [🛒 Buy it now!!]({{< param buyurl >}})

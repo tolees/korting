@@ -28,10 +28,10 @@ You can find [{{< param title >}}]({{< param buyurl >}}) with a discount here:
 
 ℹ️:
 
-- Speciaal voor mannen die last hebben van een droge en vermoeide huid
-- 24 uur lang hydratatie
 - Boost de vermoeide huid
 - Vermindert zichtbaar de 5 tekenen van vermoeidheid
+- 24 uur lang hydratatie
+- Speciaal voor mannen die last hebben van een droge en vermoeide huid
 - De crème zorgt voor een fris gevoel zonder te plakken
 
 [🛒 Buy it!!]({{< param buyurl >}})

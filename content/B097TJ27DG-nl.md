@@ -28,9 +28,9 @@ You can find [{{< param title >}}]({{< param buyurl >}}) with a discount here:
 
 ℹ️:
 
+- Esthetiek geven
 - Hoog draagcomfort
 - Traditionele veters
-- Esthetiek geven
 - treklus op de hiel
 
 [🛒 Buy it!!]({{< param buyurl >}})

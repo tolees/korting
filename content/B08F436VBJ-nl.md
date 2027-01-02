@@ -28,12 +28,12 @@ You've got [{{< param title >}}]({{< param buyurl >}}) at the following link:
 
 ℹ️:
 
-- Afneembare USB-kabel van 3 m
 - Officieel gelicentieerd voor Xbox One
+- 2 jaar beperkte garantie
+- 3,5 mm stereo headsetaansluiting
+- Afneembare USB-kabel van 3 m
 - Dubbele trilmotoren
 - Rood ontwerp met zacht aanvoelende afwerking
-- 3,5 mm stereo headsetaansluiting
-- 2 jaar beperkte garantie
 
 [🛒 Check the deal!!]({{< param buyurl >}})
 {{<world>}}B08F436VBJ{{</world>}}

@@ -29,10 +29,10 @@ There's a deal [{{< param title >}}]({{< param buyurl >}})  here:
 ℹ️:
 
 - Voor zeer droog, golvend of krullend haar
+- 10x meer geconcentreerd
 - Geschikt voor alle verschillende type krullen
 - 6 weken intense voeding
 - Vernieuwde formule
-- 10x meer geconcentreerd
 
 [🛒 Buy it now!!]({{< param buyurl >}})
 {{<world>}}B0FRGZXZC2{{</world>}}

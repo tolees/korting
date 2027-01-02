@@ -28,11 +28,11 @@ There's a deal [{{< param title >}}]({{< param buyurl >}})  here:
 
 ℹ️:
 
+- Beschermt onmiddellijk tegen UVA/UVB-stralen
+- Laat geen witte sporen achter op de huid
+- Trekt snel in
 - Geschikt voor gebruik tijdens sporten
 - Water en transpiratie bestendige formule
-- Trekt snel in
-- Laat geen witte sporen achter op de huid
-- Beschermt onmiddellijk tegen UVA/UVB-stralen
 
 [🛒 Buy it now!!]({{< param buyurl >}})
 {{<world>}}B089HCHSTW{{</world>}}

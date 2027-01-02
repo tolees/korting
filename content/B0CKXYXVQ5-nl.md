@@ -28,10 +28,10 @@ There's a deal [{{< param title >}}]({{< param buyurl >}})  here:
 
 ℹ️:
 
-- Steen: Cubic Zirkonia
-- Kleur: goud
 - Handelsmerk: Pandora
 - Vorm: gewone band
+- Steen: Cubic Zirkonia
+- Kleur: goud
 
 [🛒 Buy it now!!]({{< param buyurl >}})
 {{<world>}}B0CKXYXVQ5{{</world>}}

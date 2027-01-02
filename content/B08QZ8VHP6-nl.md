@@ -30,9 +30,9 @@ You can find [{{< param title >}}]({{< param buyurl >}}) with a discount here:
 
 - fleece stof voelt zacht en warm aan.
 - kangoeroezak aan de voorkant
-- Nike
 - capuchon met trekkoord kunt u uw dekking aanpassen.
 - sport type: Voetbal
+- Nike
 
 [🛒 Buy it!!]({{< param buyurl >}})
 {{<world>}}B08QZ8VHP6{{</world>}}

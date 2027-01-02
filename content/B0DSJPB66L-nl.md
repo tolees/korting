@@ -30,12 +30,12 @@ You've got [{{< param title >}}]({{< param buyurl >}}) at the following link:
 
 - Avocado & shea boter
 - Minder plastic*, m€€r voordeel
+- Geschikt voor alle verschillende type krullen
+- 10x meer geconcentreerd**
 - 6 weken intense voeding***
 - Voor zeer droog, golvend of krullend haar
-- Vernieuwde formule
 - Refill Shampoo - Hervulbare navulverpakking
-- 10x meer geconcentreerd**
-- Geschikt voor alle verschillende type krullen
+- Vernieuwde formule
 
 [🛒 Check the deal!!]({{< param buyurl >}})
 {{<world>}}B0DSJPB66L{{</world>}}

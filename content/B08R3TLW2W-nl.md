@@ -28,9 +28,9 @@ You can find [{{< param title >}}]({{< param buyurl >}}) with a discount here:
 
 ℹ️:
 
+- bedoeld voor alle leeftijden
 - Trekkoord
 - Voering met fleece Touch
-- bedoeld voor alle leeftijden
 - Manchetten aan de enkels
 - Warming Materiaal Stof
 
